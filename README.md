@@ -1,8 +1,13 @@
 # SmartINV SolarMAX – ESP32 display and web monitor for SolarMax S series inverters
 
 <!-- release:start -->
-**Latest release: 0.5.1** (28 December 2026) - [release notes](CHANGELOG.md)<br>
-**Install from the browser:** https://www.scanlabs.it/install/smartinv-solarmax/ (Chrome or Edge on a computer)<br>
+**Latest release: 0.5.1** (28 December 2026) - [release notes](CHANGELOG.md)
+
+**[Install the firmware from your browser on www.ScanLabs.it](https://www.scanlabs.it/install/smartinv-solarmax/)**<br>
+Connect the board with a USB data cable, choose its type and press **Install**: no flashing tool needed. Use Chrome or Edge on a computer.
+It is a complete installation and erases the settings.
+
+**All ScanLabs firmware and web installers:** [www.scanlabs.it/downloads](https://www.scanlabs.it/downloads/)<br>
 **Web sites:** [www.ScanLabs.it](https://www.scanlabs.it) - [SmartBMS.it](https://www.smartbms.it)
 <!-- release:end -->
 
